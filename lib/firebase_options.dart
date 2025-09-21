@@ -49,20 +49,5 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyA8DFMn3CS3xoT-ibqdwxFsahVVz0XIbOo',
-    appId: '1:503944095990:android:5b99bf84ea4a16ff4da4d7',
-    messagingSenderId: '503944095990',
-    projectId: 'social-nest-b0607',
-    storageBucket: 'social-nest-b0607.firebasestorage.app',
-  );
 
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyAm_DHkNGfdAqQ-Yr9ANIwkeM4QWCSJ6BE',
-    appId: '1:503944095990:ios:19c87d66fb11d9fd4da4d7',
-    messagingSenderId: '503944095990',
-    projectId: 'social-nest-b0607',
-    storageBucket: 'social-nest-b0607.firebasestorage.app',
-    iosBundleId: 'com.example.socialnest',
-  );
 }
